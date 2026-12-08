@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.1](https://github.com/CruGlobal/terraform-provider-semaphoreui/compare/v1.5.0...v1.5.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* update semantic-pr workflow to pull_request ([#115](https://github.com/CruGlobal/terraform-provider-semaphoreui/issues/115)) ([4792eb2](https://github.com/CruGlobal/terraform-provider-semaphoreui/commit/4792eb28bb9167802b5fe411c8a873470e4e5025))
+* write template task_params where SemaphoreUI reads them ([#113](https://github.com/CruGlobal/terraform-provider-semaphoreui/issues/113)) ([4ab4acd](https://github.com/CruGlobal/terraform-provider-semaphoreui/commit/4ab4acde678f1e337915e1caedc8913c092aada3))
+
 ## [1.5.0](https://github.com/CruGlobal/terraform-provider-semaphoreui/compare/v1.4.1...v1.5.0) (2026-05-12)
 
 
